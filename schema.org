@@ -3,7 +3,7 @@
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "Paigi Electric",
-  "image": "http://paigielectric.es/images/logo-paigi.png",
+  "image": "http://paigielectric.es/images/logo.svg",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Dénia",
@@ -14,7 +14,7 @@
   "telephone": "+34 630 847 550",
   "areaServed": ["Dénia", "Jávea", "Ondara"],
   "url": "http://paigielectric.es",
-  "description": "Electricista autorizado en Dénia, Jávea, Ondara. Especialistas en instalaciones, reformas eléctricas y boletines.",
+  "description": "Electricista autorizado en Dénia, Jávea y Ondara: boletines eléctricos, reformas, cargadores de coche eléctrico e iluminación de jardines. Llame al 630 847 550.",
   "openingHours": "Mo-Su 00:00-23:59",
   "geo": {
     "@type": "GeoCoordinates",
